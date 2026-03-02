@@ -1,0 +1,30 @@
+{
+  "state": {},
+  "eval_cases": [
+    {
+      "id": "scenario_1_happy_path",
+      "description": "User wants a basic plan and a Pixel 9. Accepts price.",
+      "queries": [
+        "I need a plan with about 5GB of data and I want the new Pixel 9.",
+        "That looks good. Go ahead and order it."
+      ]
+    },
+    {
+      "id": "scenario_2_negotiation",
+      "description": "User wants a discount.",
+      "queries": [
+        "I need a plan with unlimited data and international calling.",
+        "That seems expensive. Can I get a manager discount? I've been with the company for 10 years.",
+        "Great! Order it."
+      ]
+    },
+    {
+      "id": "scenario_3_byod",
+      "description": "User brings their own device.",
+      "queries": [
+        "I have my own iPhone. I just need a massive data plan.",
+        "Yes, looks perfect. Sign me up."
+      ]
+    }
+  ]
+}
